@@ -1,5 +1,5 @@
 # github
-assignment 3
+question 1
 #include<iostream>
 #include<cstring>
 using namespace std;
